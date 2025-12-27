@@ -1,0 +1,15 @@
+com\example\tests\DragAndDropTest.class
+com\example\tests\SimpleTest.class
+com\example\tests\TextBoxTest.class
+com\example\tests\ButtonsTest.class
+com\example\utils\BasePage.class
+com\example\utils\BaseTest.class
+com\example\pages\AlertsPage.class
+com\example\tests\BrowserWindowsTest.class
+com\example\tests\AlertsTest.class
+com\example\pages\BrowserWindowsPage.class
+com\example\tests\UploadDownloadTest.class
+com\example\pages\ButtonsPage.class
+com\example\pages\DragAndDropPage.class
+com\example\pages\TextBoxPage.class
+com\example\pages\UploadDownloadPage.class
